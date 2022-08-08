@@ -1,0 +1,1 @@
+La estructura de control iterativo FOR nos permite enumerar de forma ordenada ascendente o descendente una serie de números. 
